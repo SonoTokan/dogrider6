@@ -1,0 +1,6 @@
+{
+  "name": "大狗骑自行车6",
+  "description": "控制巨型主角狗邮递小黄在城市中疯狂骑行、体验真实物理与动态天气，升级狗狗与枪械符文，并支持局域网联机与狙击精英风格轴心国入侵模式。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
